@@ -1,0 +1,50 @@
+/* 
+
+display : flex 
+justify-conent => center , flex-start , flex-end  , space-between evenly around 
+flex-wrap => wrap , nowrap , wrap-reverse 
+flex-direction => coloumn , coloumn-reverse , row , row-reverse 
+align-items => center , flex-start m flex-end , stretch.... 
+align-content => 
+
+*/
+/* .parent {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 1px;
+  background-color: lightblue;
+  height: 100vh;
+  align-items: flex-end;
+  flex-direction: row-reverse;
+
+  .child {
+    width: 250px;
+    height: 250px;
+    background-color: red;
+    margin: 0 20px;
+    margin-bottom: 200px;
+  }
+} */
+
+.parent {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  flex-direction: column;
+  height: 100vh;
+
+  justify-content: flex-end;
+  align-content: flex-start;
+  
+ 
+  
+ 
+  
+  .child {
+    width: 250px;
+    height: 250px;
+    background-color: red;
+  }
+}
